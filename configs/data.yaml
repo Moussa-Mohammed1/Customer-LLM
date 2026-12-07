@@ -1,0 +1,20 @@
+dataset:
+  name: "bitext/Bitext-customer-support-llm-chatbot-training-dataset"
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  instruction_col: "instruction"
+  response_col: "response"
+  category_col: "category"
+  intent_col: "intent"
+
+split:
+  train_ratio: 0.80
+  val_ratio: 0.10
+  test_ratio: 0.10
+  seed: 42
+  stratify_by: "intent"
+
+tokenizer:
+  model_name: "Qwen/Qwen2.5-1.5B-Instruct"
+  max_length: 1024
+  system_prompt: "You are a helpful, accurate, and polite e-commerce customer support assistant. Help customers with orders, payments, refunds, shipping, and account management."

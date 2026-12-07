@@ -1,0 +1,14 @@
+vllm:
+  model: "outputs/merged-final-model"
+  host: "0.0.0.0"
+  port: 8000
+  dtype: "auto"
+  max_model_len: 2048
+  gpu_memory_utilization: 0.85
+  enable_prefix_caching: true
+  tensor_parallel_size: 1
+
+benchmark:
+  concurrency_levels: [1, 4, 8, 16]
+  num_requests: 50
+  max_tokens: 200

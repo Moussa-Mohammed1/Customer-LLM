@@ -1,0 +1,17 @@
+evaluation:
+  results_dir: "data/evaluations"
+  max_new_tokens: 256
+  temperature: 0.2
+  top_p: 0.9
+  metrics:
+    - "bleu"
+    - "rouge"
+    - "bertscore"
+  human_rubric:
+    criteria:
+      - "relevance"
+      - "accuracy"
+      - "coherence"
+      - "overall_quality"
+    scale: "1-5"
+    track_hallucinations: true
