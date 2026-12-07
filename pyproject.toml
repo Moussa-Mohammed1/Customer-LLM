@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "customer-llm"
+version = "0.1.0"
+description = "E-commerce customer support LLM chatbot using Qwen2.5-1.5B-Instruct, LoRA, QLoRA, vLLM, and Streamlit"
+requires-python = ">=3.10"
+dependencies = [
+    "datasets>=2.20.0",
+    "transformers>=4.46.0",
+    "accelerate>=1.0.0",
+    "peft>=0.13.0",
+    "trl>=0.12.0",
+    "bitsandbytes>=0.44.0",
+    "evaluate>=0.4.3",
+    "rouge-score>=0.1.2",
+    "sacrebleu>=2.4.0",
+    "bert-score>=0.3.13",
+    "streamlit>=1.39.0",
+    "httpx>=0.27.0",
+    "pyyaml>=6.0.2",
+    "pandas>=2.2.0",
+    "numpy>=1.26.0",
+    "tqdm>=4.66.0",
+]
+
+[project.optional-dependencies]
+vllm = [
+    "vllm>=0.6.3",
+]
+dev = [
+    "ipykernel>=6.29.0",
+    "pytest>=8.3.0",
+    "ruff>=0.7.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
