@@ -1,0 +1,4 @@
+model_alias,model_id,num_samples,bleu,rouge1_f1,rouge2_f1,rougeL_f1,bertscore_f1,avg_latency_sec,peak_vram_gb
+base,Qwen/Qwen2.5-1.5B-Instruct,200,7.7398,0.3865,0.1103,0.2103,0.8655,3.0872,2.9
+lora,Moussa-Mohammed/qwen2.5-1.5b-customer-support,200,30.6404,0.5729,0.3024,0.4086,0.9156,2.92,2.9
+qlora,Moussa-Mohammed/qwen2.5-1.5b-customer-support-qlora,200,30.3055,0.5712,0.2938,0.4083,0.9145,2.8398,2.9
