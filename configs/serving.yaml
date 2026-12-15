@@ -1,5 +1,5 @@
 vllm:
-  model: "outputs/merged-final-model"
+  model: "Moussa-Mohammed/qwen2.5-1.5b-customer-support"
   host: "0.0.0.0"
   port: 8000
   dtype: "auto"
